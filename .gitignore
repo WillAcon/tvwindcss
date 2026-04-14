@@ -12,7 +12,7 @@
 
 # Ignore compiled assets (opcional según tu flujo)
 
-# /dist/
+/dist/*
 
 # Lock files
 
