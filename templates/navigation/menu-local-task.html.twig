@@ -1,0 +1,18 @@
+{#
+/**
+ * @file
+ * Theme override for a local task link.
+ *
+ * Available variables:
+ * - attributes: HTML attributes for the wrapper element.
+ * - is_active: Whether the task item is an active tab.
+ * - link: A rendered link element.
+ *
+ * Note: This template renders the content for each task item in
+ * menu-local-tasks.html.twig.
+ *
+ * @see template_preprocess_menu_local_task()
+ */
+#}
+{% set link = link|merge({ '#attributes': { 'class': [ 'block', 'p-4', 'border-b-2', 'text-lg', 'font-poppins', 'transition-all', 'ease-in-out duration-200', 'hover:text-violet-900', is_active? 'text-neutral-900' : 'text-neutral-500', is_active? 'border-violet-900' : 'border-transparent' ] } }) %}
+<div class="carousel-item">{{ link }}</div>

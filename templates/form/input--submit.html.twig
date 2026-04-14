@@ -1,0 +1,32 @@
+{#
+/**
+ * @file
+ * Theme override for an 'input' #type form element.
+ *
+ * Available variables:
+ * - attributes: A list of HTML attributes for the input element.
+ * - children: Optional additional rendered elements.
+ *
+ * @see template_preprocess_input()
+ */
+#}
+{%
+  set classes = [
+    'w-full',
+    'text-center',
+    'text-xl',
+    'bg-violet-900',
+    'text-white',
+    'font-poppins',
+    'rounded-xl',
+    'py-4',
+    'font-semibold',
+    'hover:bg-violet-700',
+    'hover:text-white',
+    'transition-all',
+    'ease-in-out duration-300',
+    'mt-2',
+    'cursor-pointer',
+  ]
+%}
+<input{{ attributes.addClass(classes) }} />{{ children }}

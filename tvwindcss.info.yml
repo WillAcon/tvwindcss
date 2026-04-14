@@ -1,0 +1,31 @@
+name: 'TV Windcss'
+type: theme
+base theme: stable9
+description: A starter kit theme for Drupal and Tailwind CSS.
+core_version_requirement: ^9 || ^10 || ^11
+php: 8.1
+
+
+version: '1.0.0'
+project: 'tvwindcss'
+datestamp: 1718994541
+
+regions:
+  navigation: 'Navigation'
+  header: 'Top Bar'
+  highlighted: 'Highlighted'
+  help: 'Help'
+  content: 'Content'
+  sidebar_first: 'Primary'
+  sidebar_second: 'Secondary'
+  sidebar_third: 'Third'
+  footer: 'Footer'
+  page_top: 'Page top'
+  page_bottom: 'Page bottom'
+
+libraries:
+  - tvwindcss/global-styling
+  - tvwindcss/librerias
+
+libraries-override:
+  core/jquery: tvwindcss/jquery

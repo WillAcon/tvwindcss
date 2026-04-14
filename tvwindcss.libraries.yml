@@ -1,0 +1,26 @@
+global-styling:
+  css:
+    base:
+      # dist/tailwind.css: {} # ACTIVAR PARA PRODUCCIÓN EJECUTANDO: npm run build
+      dist/full.min.css: {}
+  js:
+    https://cdn.tailwindcss.com: { type: external, minified: true } #COMENTAR PARA PRODUCUCCIÓN Y COLOCAR EL CSS COMPILADO
+    assets/js/main.js: {}
+  dependencies:
+    - tvwindcss/jquery
+    - core/drupal
+    - core/drupalSettings
+librerias:
+  css:
+    base:
+      assets/lib/fontawesome/css/all.css: {}
+      assets/lib/slick/slick/slick.css: {}
+  js:
+    assets/lib/fontawesome/js/all.js: {}
+    assets/lib/slick/slick/slick.min.js: {}
+
+jquery:
+  version: 3.7.1
+  header: true
+  js:
+    assets/lib/jquery.min.js: { minified: true, weight: -20 }

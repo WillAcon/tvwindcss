@@ -1,0 +1,55 @@
+# Logs
+
+/*.log
+
+# Node
+
+/node_modules/
+
+# Build / manifest
+
+/mix-manifest.json
+
+# Ignore compiled assets (opcional según tu flujo)
+
+# /dist/
+
+# Lock files
+
+/package-lock.json
+/yarn.lock
+
+# ========================
+
+# macOS files
+
+# ========================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon must end with two \r
+
+Icon
+
+# Thumbnails
+
+._*
+
+# Files that might appear in root
+
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+
+# AFP share
+
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk

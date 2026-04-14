@@ -1,0 +1,59 @@
+<?php
+
+/**
+ * Contains Tara theme override and preprocess functions.
+ */
+
+use Drupal\file\Entity\File;
+
+
+
+/**
+ * Tara page preprocess.
+ * Define variables for theme settings.
+ */
+function tvwindcss_preprocess_page(array &$variables) {
+	$config = \Drupal::config('system.site');
+	$variables['site_name'] = $config->get('name');
+	$variables['site_slogan'] = $config->get('slogan');
+	
+}
+
+
+
+/**
+ * Html preprocess for Tara theme.
+ * Adds body classes if certain regions have content.
+ * Used for creating different page layout.
+ */
+function tvwindcss_preprocess_html(&$variables) {
+  $variables['base_path'] = base_path();
+  // Add variables for theme Settings
+ $variables['is_front'] = \Drupal::service('path.matcher')->isFrontPage();
+	// Slider image
+
+}
+
+/* *
+ * Add current page to breadcrumb.
+ */
+function tvwindcss_preprocess_breadcrumb(&$variables) {
+	$request = \Drupal::request();
+	$route_match = \Drupal::routeMatch();
+	$page_title = \Drupal::service('title_resolver')->getTitle($request, $route_match->getRouteObject());
+	if (!empty($page_title)) {
+		$variables['breadcrumb'][] = [
+			'text' => $page_title,
+		];
+		// Add cache context based on url.
+		$variables['#cache']['contexts'][] = 'url';
+	}
+}
+
+
+function tvwindcss_theme_suggestions_page_alter(array &$suggestions, array $variables) {
+  if ($node = \Drupal::routeMatch()->getParameter('node')) {
+	$suggestions[] = 'page__' . $node->bundle();
+  }
+}
+
