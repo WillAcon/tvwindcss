@@ -51,6 +51,7 @@ theme/
 ```
 mkdir -p themes/custom
 cd themes/custom
+git clone https://github.com/WillAcon/tvwindcss tvwindcss
 cd tvwindcss
 ```
 
